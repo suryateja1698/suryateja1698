@@ -53,7 +53,3 @@ When I'm not debugging production issues or thinking about system design, you'll
 <p align="center">
   <i>"First make it work. Then make it right. Then make it fast."</i>
 </p>
-
-<p align="center">
-  <img src="https://komarev.com/ghpvc/?username=surateja1698&label=Profile%20Views&color=0e75b6&style=flat" alt="Profile Views" />
-</p>
